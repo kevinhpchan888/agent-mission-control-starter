@@ -4,6 +4,8 @@ A local mission-control dashboard for agent work. It adds a dark, gold-accented 
 
 ## Open the dashboard
 
+Run these steps on the computer where you want to use Mission Desk. The address `127.0.0.1` always points back to the device opening the browser. It works on that computer after you start the dashboard there.
+
 1. Install [Node.js 24 LTS](https://nodejs.org/en/download) (24.11.0 or newer).
 2. Download the [ZIP](https://github.com/kevinhpchan888/agent-mission-control-starter/releases/download/v1.0.0/agent-mission-control-starter.zip) and unzip it. Open a terminal in the extracted folder and run:
 
@@ -11,13 +13,13 @@ A local mission-control dashboard for agent work. It adds a dark, gold-accented 
    npm start
    ```
 
-3. Open [Mission Desk](http://127.0.0.1:3170/) in your browser. The sample board opens immediately. No account or membership is needed.
+3. Leave that terminal running. When it prints **Mission Desk is ready**, open [the dashboard](http://127.0.0.1:3170/) in a browser on the same computer. The sample board requires no account.
 
 If you use Codex, open the extracted folder in Codex and ask it to follow this README and start the dashboard.
 
 ## Show your own agents and tasks
 
-1. In a second terminal, run the [Paperclip quick start](https://docs.paperclip.ing/reference/cli/installation/):
+1. On that same computer, open a second terminal and run the [Paperclip quick start](https://docs.paperclip.ing/reference/cli/installation/):
 
    ```sh
    npx paperclipai@2026.1207.0 onboard --yes --no-install-service
