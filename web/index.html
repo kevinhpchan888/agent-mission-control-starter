@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c111b">
+  <title>Mission Desk · Agent operations</title>
+  <link rel="stylesheet" href="/desk.css">
+  <script type="module" src="/desk.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span> Mission <strong>Desk</strong></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#agents">Agents</a>
+      <a href="#setup">Setup</a>
+    </nav>
+    <a class="paperclip" href="http://127.0.0.1:3100/" target="_blank" rel="noopener noreferrer">Open Paperclip <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="top">
+    <section class="masthead" aria-labelledby="workspace">
+      <div class="mast-copy">
+        <p class="source" id="source">Demo workspace</p>
+        <h1 id="workspace">Studio North</h1>
+        <p class="subtitle">See what needs a decision and where the work is moving.</p>
+      </div>
+      <div class="readiness">
+        <span class="readiness-label">Tasks needing attention</span>
+        <strong id="attention-count">0</strong>
+        <a href="#attention">View queue <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <div class="toolbar">
+      <p id="connection" role="status" aria-live="polite">Loading the example board…</p>
+      <div class="controls">
+        <label id="company-field" hidden>Company <select id="companies"></select></label>
+        <button id="refresh" type="button" hidden>Refresh</button>
+        <button id="toggle-source" class="primary" type="button">Connect Paperclip</button>
+      </div>
+    </div>
+    <section id="work" class="work" aria-labelledby="work-heading">
+      <div class="section-heading">
+        <div><h2 id="work-heading">Work board</h2><p id="work-summary"></p></div>
+        <label class="filter">Filter work <input type="search" id="filter" placeholder="Title, task ID, or agent"></label>
+      </div>
+      <div id="lanes" class="lanes"></div>
+      <details class="completed" id="completed"><summary id="completed-label">Closed work</summary><ul id="closed"></ul></details>
+    </section>
+    <section id="agents" class="agents" aria-labelledby="agent-heading">
+      <div class="section-heading"><div><h2 id="agent-heading">Agents</h2><p>Assignments and last reported agent status.</p></div></div>
+      <div id="agent-cards" class="agent-cards"></div>
+    </section>
+    <details class="setup" id="setup">
+      <summary>Connect your own workspace</summary>
+      <ol>
+        <li>In a separate terminal run <code>npx paperclipai@2026.1207.0 onboard --yes --no-install-service</code>.</li>
+        <li>Open Paperclip and create a company. Add an agent and assign it a task.</li>
+        <li>Return here and select <strong>Connect Paperclip</strong>.</li>
+      </ol>
+      <p>Manage tasks and agent settings in Paperclip. This board reads the current workspace every 30 seconds while open.</p>
+    </details>
+  </main>
+  <footer>Mission Desk <span>Local agent operations</span></footer>
+</body>
+</html>
